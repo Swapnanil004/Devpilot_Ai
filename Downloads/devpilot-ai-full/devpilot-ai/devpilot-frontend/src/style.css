@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; background: #0f1218; color: #e6e8ec; max-width: 860px; margin: 0 auto; padding: 16px; }
+section { border: 1px solid #2a303c; border-radius: 8px; padding: 12px; margin-bottom: 12px; }
+input, select, button { font: inherit; padding: 6px 10px; margin: 4px; background: #191d26; color: inherit; border: 1px solid #394152; border-radius: 6px; }
+button { cursor: pointer; } pre { overflow: auto; white-space: pre-wrap; background: #191d26; padding: 8px; } .error { color: #ff8a8a; }

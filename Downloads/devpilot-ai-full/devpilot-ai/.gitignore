@@ -1,0 +1,14 @@
+.env
+*.pem
+target/
+node_modules/
+dist/
+__pycache__/
+.venv/
+.idea/
+*.iml
+.vscode/
+*.log
+
+node_modules/
+devpilot-frontend/dist/
